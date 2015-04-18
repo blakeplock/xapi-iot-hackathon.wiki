@@ -1,0 +1,1 @@
+Etherpad: https://pad.riseup.net/p/xAPI_and_IoT_Hackathon ( http://bit.ly/1G3TJrt )
